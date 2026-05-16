@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Ubuntu", sans-serif;
+}
+
+ body {
+
+    background:linear-gradient(#111,#222);
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+body::after{
+
+    content: '';
+    width: 100%;
+    height: 100%;
+    background: red;
+    position: absolute;
+    z-index: -1;
+    clip-path: circle(40% at right 70%);
+    box-shadow: 0 10px 15px rgba(226, 102, 102, 0.775) ;
+
+
+}
+
+.container{
+
+    width: 80%;
+    height: 80%;
+    background: rgba(255,255,255,0.1);
+    border-radius: 20px ;
+    margin:auto;
+
+}
+
+nav{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+
+}
+
+.logo{
+
+    color: #fff;
+    text-decoration: none;
+    font-size: 30px ;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700 ;
+}
+
+nav ul li{
+
+    display: inline-block;
+    margin: 0 6px ;
+
+}
+
+nav ul li a{
+
+    color: #fff;
+    text-decoration: none ;
+    font-size: 18px ;
+    font-weight: 500;
+    transition: 0.7s;
+
+}
+
+nav ul li a:hover{
+
+    color: #e80202;
+    transform: scale(1.1s);
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    width :80% ;
+    margin: auto;
+    overflow: hidden;
+}
+
+.content .text{
+
+    color: #fff;
+    width: 40%;
+
+}
+
+.content .text h2{
+
+    font-size: 30px ;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px ;
+}
+
+.content .text p{
+
+    font-size: 18px ;
+    line-height: 25px ;
+    margin: 10px ;
+    letter-spacing: 1px ;
+
+}
+.content .photo{
+
+    width: 40%;
+
+}
+
+.content .photo img {
+
+    width: 400px;
+}
+
+@media (min-width:950px) and (max-width:1150px){
+
+    body{
+        
+    }
+
+}
+
+
+
+
+
+
+
+
